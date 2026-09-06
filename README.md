@@ -1,10 +1,21 @@
-## 👨‍💻 My Developer Portfolio
+# Ryan — Developer & Designer
 
-Welcome to my personal developer portfolio! This site showcases my work across web development, game design, 3D modeling, and UI/UX design. I’ve included a collection of my featured projects, skills, and experiences—built to reflect both my creativity and technical background.
+A colorful, responsive portfolio built with plain HTML, CSS, and JavaScript. Includes eight project previews, mobile navigation, scroll reveals, floating hero previews, and a motion preference control. The contact form uses the existing Formspree endpoint.
 
-Feel free to explore the projects I’ve worked on and get a better sense of what I do as a developer.
+## Local preview
 
-🔗 **Live Portfolio:** [ryguyc7.github.io/portfolio-site](https://ryguyc7.github.io/portfolio-site)
+Run `python -m http.server 5173 --bind 127.0.0.1` from this folder, then visit `http://127.0.0.1:5173`.
 
+## Build
 
-<img width="212" height="212" alt="qr_portfolio_512" src="https://github.com/user-attachments/assets/0401f936-bf6f-44a5-b6b9-5a6cf9cbbd5a" />
+Run `node scripts/build.mjs` (Node.js 22+). The dependency-free build validates internal anchors and copies only the public page, styles, script, and referenced project images to `dist/`.
+
+The root files remain compatible with GitHub Pages. `.openai/hosting.json` configures the separate Sites preview.
+
+## Design references
+
+- [Godly](https://godly.website/): portfolio and editorial design inspiration.
+- [21st.dev animated heroes](https://21st.dev/community/components/s/animated-hero): motion and hero composition inspiration.
+- [21st.dev cards](https://21st.dev/community/components/s/card): interactive project presentation inspiration.
+
+The implementation is original, using the portfolio’s existing project images and links; no component framework is required.
