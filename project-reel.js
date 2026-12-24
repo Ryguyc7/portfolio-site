@@ -7,7 +7,7 @@
     { title: 'Zoo Zoo', mark: 'ZZ', icon: 'images/app-zoo-zoo.png', kind: 'LEARNING / WEB', type: 'Vocabulary app', description: 'A playful vocabulary adventure where kids learn new words, earn stars, and unlock animal friends.', tools: 'Next.js · TypeScript · Tailwind', colors: ['#76c4a8', '#287d80'], upcoming: true },
     { title: 'Bombsy', mark: 'Bo', icon: 'images/app-bombsy.png', kind: 'GAME / iOS + WEB', type: 'Logic puzzle', description: 'Find the hidden bombs, follow the colors, and solve a bright little logic puzzle one tile at a time.', tools: 'JavaScript · Capacitor · iOS', colors: ['#ed9e80', '#a54c80'], upcoming: true },
     { title: 'Forget It', mark: 'FI', icon: 'images/app-forget-it.png', kind: 'PRODUCTIVITY / iOS + WEB', type: 'AI memory assistant', description: 'Save a thought by speaking it, then ask questions to find the details when you need them again.', tools: 'React · Firebase · Capacitor', colors: ['#70a4da', '#3f4eab'], upcoming: true },
-    { title: 'Bayberry Hill Holdings', mark: 'BH', icon: 'images/app-bayberry-hill-holdings.png', kind: 'CLIENT WEBSITE / WEB', type: 'Real estate website', description: 'A polished real estate website with coastal imagery, local service areas, and a clear path for homeowners.', tools: 'HTML · CSS · JavaScript', colors: ['#b4a071', '#776248'], upcoming: true },
+    { title: 'Nobal News', mark: 'NN', icon: 'images/app-nobal-news.png', kind: 'NEWS / iOS + WEB', type: 'News reader', description: 'Follow the places and topics you care about and compare how different publishers cover the same story.', tools: 'Next.js · TypeScript · Capacitor', url: 'https://nobal.news/', colors: ['#129eea', '#0953a5'] },
     { title: 'Routine EZ', mark: 'RE', icon: 'images/app-routine-ez.png', kind: 'PRODUCTIVITY / iOS + WEB', type: 'Routine tracker', description: 'Small routines, easier days. Build daily checklists, track your progress, and keep your day moving.', tools: 'React · TypeScript · Capacitor', colors: ['#d4a0c9', '#925b99'], upcoming: true },
     { title: 'Endless Ink', mark: 'EI', icon: 'images/app-endless-ink-v2.png', kind: 'CREATIVE TOOL / WEB', type: 'Infinite drawing canvas', description: 'An endless canvas for sketching ideas at any scale, with room to keep drawing wherever inspiration leads.', tools: 'React · TypeScript · Canvas', colors: ['#8aa6d8', '#354f96'], upcoming: true }
   ];
@@ -57,13 +57,13 @@
         ['Return to what matters', 'Keep your memories together in one place, ready to revisit when you need them.']
       ]
     },
-    'Bayberry Hill Holdings': {
-      heading: 'A clear path for homeowners.',
-      description: 'A responsive real estate website concept with a coastal visual identity and an easy-to-follow selling process.',
+    'Nobal News': {
+      heading: 'What does the local paper say?',
+      description: 'Nobal News brings local reporting and international coverage together so you can see how a story looks from different places.',
       features: [
-        ['A distinct local identity', 'Coastal photography, deep navy, warm gold, and the tree logo set the tone.'],
-        ['Explore the service area', 'An interactive map helps visitors browse the communities represented on the site.'],
-        ['A focused inquiry flow', 'The concept includes an offer form with local validation and a clearly marked demo result.']
+        ['Choose your feed', 'Pick the topics, places, and publishers you want to follow.'],
+        ['Compare coverage', 'See which details different outlets emphasize when they report on the same event.'],
+        ['Find local voices', 'Discover independent publishers and reporters based near the story.']
       ]
     },
     'Routine EZ': {
