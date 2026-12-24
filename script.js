@@ -2,41 +2,40 @@
   'use strict';
   const root = document.documentElement;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const motionButton = document.getElementById('motion-toggle');
   let paused = reducedMotion.matches;
-  try { paused = paused || localStorage.getItem('ryan-motion') === 'paused'; } catch {}
   function updateMotion() {
     root.dataset.motion = paused ? 'paused' : 'playing';
-    motionButton.textContent = paused ? 'Enable motion' : 'Pause motion';
-    motionButton.setAttribute('aria-pressed', String(paused));
     if (paused) document.querySelectorAll('.magnetic').forEach(button => { button.style.transform = ''; });
   }
   updateMotion();
-  motionButton.addEventListener('click', () => {
-    paused = !paused;
-    updateMotion();
-    try { localStorage.setItem('ryan-motion', paused ? 'paused' : 'playing'); } catch {}
-  });
   reducedMotion.addEventListener('change', event => { paused = event.matches; updateMotion(); });
-  const menu = document.querySelector('.menu-toggle');
   const navigation = document.querySelector('.nav-links');
-  function closeMenu(returnFocus = false) {
-    navigation.classList.remove('open');
-    menu.setAttribute('aria-expanded', 'false');
-    menu.setAttribute('aria-label', 'Open navigation');
-    menu.querySelector('span').textContent = '+';
-    if (returnFocus) menu.focus();
+  const navBar = document.querySelector('.hero-nav');
+  const navLinks = [...navigation.querySelectorAll('a[href^="#"]')];
+  let navUpdatePending = false;
+  function updateNavigation() {
+    navUpdatePending = false;
+    navBar.classList.toggle('is-scrolled', window.scrollY > 72);
+    const marker = window.scrollY + Math.min(window.innerHeight * .34, 280);
+    let current = 'home';
+    for (const id of ['projects', 'about', 'contact']) {
+      const section = document.getElementById(id);
+      if (section && marker >= section.getBoundingClientRect().top + window.scrollY) current = id;
+    }
+    navLinks.forEach(link => {
+      const active = link.getAttribute('href') === `#${current}`;
+      link.classList.toggle('is-current', active);
+      if (active) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
   }
-  menu.addEventListener('click', () => {
-    const open = navigation.classList.toggle('open');
-    menu.setAttribute('aria-expanded', String(open));
-    menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-    menu.querySelector('span').textContent = open ? '−' : '+';
-  });
-  navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => closeMenu()));
-  document.addEventListener('keydown', event => { if (event.key === 'Escape' && navigation.classList.contains('open')) closeMenu(true); });
-  document.addEventListener('click', event => { if (!event.target.closest('.nav')) closeMenu(); });
-  matchMedia('(min-width: 761px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+  window.addEventListener('scroll', () => {
+    if (navUpdatePending) return;
+    navUpdatePending = true;
+    requestAnimationFrame(updateNavigation);
+  }, { passive: true });
+  window.addEventListener('pageshow', updateNavigation);
+  updateNavigation();
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {

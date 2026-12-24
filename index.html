@@ -4,61 +4,112 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Ryan is a developer and designer building thoughtful websites, mobile apps, and games. Explore selected projects and get in touch.">
-<meta name="theme-color" content="#f7f7f0">
+<meta name="theme-color" content="#17175a">
 <title>Ryan — Developer & Designer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script src="script.js" defer></script>
+<link rel="stylesheet" href="styles.css?v=portfolio-20260929">
+<link rel="stylesheet" href="immersive.css?v=portfolio-20260929">
+<link rel="stylesheet" href="hero-scene.css?v=portfolio-20261007-1">
+<link rel="stylesheet" href="site-theme.css?v=portfolio-20261006-15">
+<link rel="stylesheet" href="project-reel.css?v=portfolio-20261007-15">
+<script src="script.js?v=portfolio-20260930-2" defer></script>
+<script src="hero-scene.js?v=portfolio-20260930-1" defer></script>
+<script src="project-reel.js?v=portfolio-20261007-14" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#projects">Skip to work</a>
-<nav class="nav" aria-label="Main navigation">
-<a class="logo" href="#home" aria-label="Ryan home">ryan<span class="logo-star" aria-hidden="true">✳</span></a>
-<div class="nav-links" id="navigation"><a href="#projects">The work <span>08</span></a><a href="#about">A little about me</a><a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a></div>
-<button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation">Menu <span aria-hidden="true">+</span></button>
+<nav class="nav hero-nav" aria-label="Main navigation">
+  <a class="hero-brand" href="#home" aria-label="Ryan Crahan, home">RC</a>
+  <div class="nav-links" id="navigation">
+    <a class="is-current" href="#home" aria-current="page" aria-label="Home"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span class="nav-text">Home</span></a>
+    <a href="#projects" aria-label="Projects"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="nav-text">Projects</span></a>
+    <a href="#about" aria-label="About"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg><span class="nav-text">About</span></a>
+    <a href="#contact" aria-label="Contact"><svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span class="nav-text">Contact</span></a>
+  </div>
+  <div class="nav-actions">
+    <a class="hero-nav-contact liquid-button" href="#contact"><span class="liquid-button__content">Let’s Talk</span></a>
+  </div>
 </nav>
 <main>
-<header class="hero wrap" id="home">
-<div class="hero-copy">
-<p class="eyebrow"><span class="status-dot"></span> INDEPENDENT DEVELOPER & DESIGNER</p>
-<h1>Good ideas.<br>Great <span class="highlight">digital</span><br>experiences<span class="period">.</span></h1>
-<p class="hero-intro">Hey, I’m Ryan. I turn “what if” into websites,<br class="desktop-break"> apps, and games that people love to use.</p>
-<a href="#projects" class="button button-dark magnetic">Explore my work <span class="button-arrow" aria-hidden="true">↗</span></a>
-</div>
-<div class="hero-art" aria-label="A preview of my EchoType and Word Surge projects">
-<div class="art-backdrop" aria-hidden="true"></div><div class="art-grid" aria-hidden="true"></div>
-<div class="orbit-label" aria-hidden="true">A LITTLE CODE. A LOT OF POSSIBILITY.</div>
-<div class="art-star" aria-hidden="true">✳</div>
-<a class="floating-window" href="https://echo-type.com" target="_blank" rel="noopener noreferrer" aria-label="Visit EchoType (opens in a new tab)"><div class="window-bar"><span class="window-dots">● ● ●</span><span>echo-type.com</span><span>↗</span></div><img src="images/EchoType.png" alt="EchoType website" width="1904" height="945" fetchpriority="high"></a>
-<a class="floating-phone" href="https://word-surge.web.app/" target="_blank" rel="noopener noreferrer" aria-label="Play Word Surge (opens in a new tab)"><div class="phone-camera" aria-hidden="true"></div><img src="images/WordSurge1.png" alt="Word Surge game home screen" width="1919" height="946"></a>
-<div class="art-note" aria-hidden="true"><span>↗</span> Made to be<br><strong>experienced.</strong></div>
-<div class="art-tag" aria-hidden="true"><span>✦</span> From idea to internet</div>
-</div>
-<div class="hero-bottom"><span>THOUGHTFULLY DESIGNED. BUILT TO WORK.</span><a href="#projects">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+<header class="hero hero-static" id="home">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grain" aria-hidden="true"></div>
+  <div class="hero-hills" aria-hidden="true">
+    <svg viewBox="0 0 1600 230" preserveAspectRatio="none" focusable="false">
+      <defs>
+        <linearGradient id="hill-back-shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7560c1"/><stop offset=".65" stop-color="#5145a9"/><stop offset="1" stop-color="#3a3796"/></linearGradient>
+        <linearGradient id="hill-middle-shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3d449f"/><stop offset="1" stop-color="#252c7c"/></linearGradient>
+        <linearGradient id="hill-front-shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#222d7a"/><stop offset="1" stop-color="#111b59"/></linearGradient>
+      </defs>
+      <path class="hero-hill-back" d="M0 145 C96 132 157 96 228 66 C256 54 280 48 307 56 C372 75 414 111 505 117 C589 123 659 118 735 132 C814 147 876 133 944 119 C1023 101 1065 89 1124 101 C1193 115 1261 107 1337 77 C1414 45 1493 47 1600 76 L1600 230 H0 Z"/>
+      <path class="hero-hill-middle" d="M0 176 C95 163 169 145 249 153 C324 161 386 146 460 152 C542 158 619 173 702 166 C782 160 838 144 920 151 C1015 160 1075 177 1170 165 C1248 156 1307 139 1389 145 C1466 151 1523 126 1600 130 L1600 230 H0 Z"/>
+      <path class="hero-hill-front" d="M0 198 C112 187 189 180 278 191 C353 200 432 185 518 188 C613 191 678 202 768 195 C842 189 909 180 988 188 C1087 198 1150 196 1233 186 C1304 178 1377 187 1463 191 C1526 194 1561 186 1600 184 L1600 230 H0 Z"/>
+    </svg>
+  </div>
+  <div class="hero-content wrap">
+    <div class="hero-scene" aria-label="Featured projects and tools">
+      <a class="float-project float-project-1 orbit-item has-artwork" href="#projects" data-project="0" draggable="false" aria-label="Explore Word Surge project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-word-surge.png" alt="" draggable="false"></span><span class="orb-tooltip">Word Surge</span></a>
+      <span class="float-tool orbit-item" role="img" aria-label="Apple"><span class="float-inner orb-shell"><img class="orb-tool-icon" src="images/tech-apple.svg" alt="" draggable="false"></span><span class="orb-tooltip" aria-hidden="true">Apple</span></span>
+      <a class="float-project float-project-2 orbit-item has-artwork" href="#projects" data-project="1" draggable="false" aria-label="Explore All Talk project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-all-talk.png" alt="" draggable="false"></span><span class="orb-tooltip">All Talk</span></a>
+      <span class="float-tool orbit-item" role="img" aria-label="React"><span class="float-inner orb-shell"><img class="orb-tool-icon" src="images/tech-react.svg" alt="" draggable="false"></span><span class="orb-tooltip" aria-hidden="true">React</span></span>
+      <a class="float-project float-project-3 orbit-item has-artwork" href="#projects" data-project="2" draggable="false" aria-label="Explore Zoo Zoo project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-zoo-zoo.png" alt="" draggable="false"></span><span class="orb-tooltip">Zoo Zoo</span></a>
+      <span class="float-tool orbit-item" role="img" aria-label="Firebase"><span class="float-inner orb-shell"><img class="orb-tool-icon" src="images/tech-firebase.svg" alt="" draggable="false"></span><span class="orb-tooltip" aria-hidden="true">Firebase</span></span>
+      <a class="float-project float-project-4 orbit-item has-artwork" href="#projects" data-project="3" draggable="false" aria-label="Explore Bombsy project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-bombsy.png" alt="" draggable="false"></span><span class="orb-tooltip">Bombsy</span></a>
+      <span class="float-tool orbit-item" role="img" aria-label="TypeScript"><span class="float-inner orb-shell"><img class="orb-tool-icon" src="images/tech-typescript.svg" alt="" draggable="false"></span><span class="orb-tooltip" aria-hidden="true">TypeScript</span></span>
+      <a class="float-project float-project-5 orbit-item has-artwork" href="#projects" data-project="4" draggable="false" aria-label="Explore Forget It project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-forget-it.png" alt="" draggable="false"></span><span class="orb-tooltip">Forget It</span></a>
+      <span class="float-tool orbit-item" role="img" aria-label="Python"><span class="float-inner orb-shell"><img class="orb-tool-icon" src="images/tech-python.svg" alt="" draggable="false"></span><span class="orb-tooltip" aria-hidden="true">Python</span></span>
+      <a class="float-project float-project-6 orbit-item has-artwork" href="#projects" data-project="5" draggable="false" aria-label="Explore Bayberry Hill Holdings project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-bayberry-hill-holdings.png" alt="" draggable="false"></span><span class="orb-tooltip">Bayberry Hill Holdings</span></a>
+      <span class="float-tool orbit-item" role="img" aria-label="Unity"><span class="float-inner orb-shell"><img class="orb-tool-icon" src="images/tech-unity.svg" alt="" draggable="false"></span><span class="orb-tooltip" aria-hidden="true">Unity</span></span>
+      <a class="float-project float-project-7 orbit-item has-artwork" href="#projects" data-project="6" draggable="false" aria-label="Explore Routine EZ project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-routine-ez.png" alt="" draggable="false"></span><span class="orb-tooltip">Routine EZ</span></a>
+      <span class="float-tool orbit-item" role="img" aria-label="GitHub"><span class="float-inner orb-shell"><img class="orb-tool-icon" src="images/tech-github.svg" alt="" draggable="false"></span><span class="orb-tooltip" aria-hidden="true">GitHub</span></span>
+      <a class="float-project float-project-8 orbit-item has-artwork" href="#projects" data-project="7" draggable="false" aria-label="Explore Endless Ink project"><span class="float-inner orb-shell"><img class="project-icon" src="images/app-endless-ink-v2.png" alt="" draggable="false"></span><span class="orb-tooltip">Endless Ink</span></a>
+    </div>
+    <div class="hero-center">
+      <h1>Ryan Crahan</h1>
+      <p class="hero-role">Developer &amp; Designer</p>
+      <div class="hero-actions">
+        <a class="hero-button hero-button-primary liquid-button" href="#projects"><span class="liquid-button__content">View My Work <span class="liquid-button__arrow" aria-hidden="true">↗</span></span></a>
+        <a class="hero-button hero-button-secondary liquid-button" href="#contact"><span class="liquid-button__content">Get In Touch</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-bottomline">
+    <a href="#projects"><span aria-hidden="true">↓</span>Scroll to explore</a>
+  </div>
 </header>
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><div>WEB DEVELOPMENT <span>✳</span> MOBILE APPS <span>✳</span> INTERACTIVE EXPERIENCES <span>✳</span> CREATIVE THINKING <span>✳</span></div><div>WEB DEVELOPMENT <span>✳</span> MOBILE APPS <span>✳</span> INTERACTIVE EXPERIENCES <span>✳</span> CREATIVE THINKING <span>✳</span></div></div></div>
-<section class="work wrap" id="projects" aria-labelledby="work-title">
-<div class="section-top reveal"><p class="eyebrow">01 / SELECTED WORK</p><span class="small-note">A few ideas I’ve brought to life.</span></div>
-<div class="section-heading reveal"><h2 id="work-title">Less talking.<br><span class="muted">More making.</span></h2><span class="work-count">8 projects<br>and counting ↗</span></div>
-<div class="projects-grid"><article class="project reveal"><a class="project-visual lime" href="https://word-surge.web.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit Word Surge (opens in a new tab)"><span class="project-number">01 / PLAY</span><img src="images/WordSurge1.png" alt="Word Surge project preview" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-info"><h3>Word Surge</h3><span>iOS · Unity · Web</span></div><p>A daily word challenge. A little competition. One more round.</p></article>
-<article class="project reveal"><a class="project-visual lavender" href="https://echo-type.com" target="_blank" rel="noopener noreferrer" aria-label="Visit EchoType (opens in a new tab)"><span class="project-number">02 / PRODUCTIVITY</span><img src="images/EchoType.png" alt="EchoType project preview" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-info"><h3>EchoType</h3><span>SaaS · Firebase</span></div><p>Human-like typing, with a rhythm all its own.</p></article>
-<article class="project reveal"><div class="project-visual peach" ><span class="project-number">03 / PERSPECTIVE</span><img src="images/DroneViewVisuals.png" alt="Drone Real Estate project preview" loading="lazy"><span class="progress-pill">In progress</span></div><div class="project-info"><h3>Drone Real Estate</h3><span>Web · Visual design</span></div><p>A fresh perspective on standout properties.</p></article>
-<article class="project reveal"><div class="project-visual blue" ><span class="project-number">04 / CONNECTION</span><img src="images/FamilyTree.png" alt="Family Archives project preview" loading="lazy"><span class="progress-pill">In progress</span></div><div class="project-info"><h3>Family Archives</h3><span>Mobile</span></div><p>Build, preserve, and share the stories that connect us.</p></article>
-<article class="project reveal"><a class="project-visual pink" href="https://themulticalc.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit The Multi Calc (opens in a new tab)"><span class="project-number">05 / EVERYDAY TOOLS</span><img src="images/themulticalc1.png" alt="The Multi Calc project preview" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-info"><h3>The Multi Calc</h3><span>Web · Performance</span></div><p>50+ calculators. Everyday problems, sorted.</p></article>
-<article class="project reveal"><a class="project-visual yellow" href="https://santagato-studios.web.app" target="_blank" rel="noopener noreferrer" aria-label="Visit Santagato Studios Games (opens in a new tab)"><span class="project-number">06 / GOOD TIMES</span><img src="images/SantagatoStudios.png" alt="Santagato Studios Games project preview" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-info"><h3>Santagato Studios Games</h3><span>Realtime · Web</span></div><p>Fan-made party games for a room full of friends.</p></article>
-<article class="project reveal"><a class="project-visual mint" href="https://dropora.shop" target="_blank" rel="noopener noreferrer" aria-label="Visit Dropora (opens in a new tab)"><span class="project-number">07 / DISCOVERY</span><img src="images/Dropora.png" alt="Dropora project preview" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-info"><h3>Dropora</h3><span>Web · Firebase</span></div><p>Keep up with your favorite creators. Never miss a drop.</p></article>
-<article class="project reveal"><a class="project-visual lilac" href="https://ryguyc7.github.io/text-editor/" target="_blank" rel="noopener noreferrer" aria-label="Visit Text Editor (opens in a new tab)"><span class="project-number">08 / EXPERIMENTATION</span><img src="images/TextEditor.png" alt="Text Editor project preview" loading="lazy"><span class="project-open" aria-hidden="true">↗</span></a><div class="project-info"><h3>Text Editor</h3><span>Canvas · Web</span></div><p>Typography with room to play. Gradients, outlines, and more.</p></article></div>
+<div class="page-continuation">
+<section class="work wrap project-reel" id="projects" aria-labelledby="work-title">
+  <h2 id="work-title" class="sr-only">Selected work</h2>
+  <div class="reel-stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Projects. Swipe, drag, or use left and right arrow keys to browse."><div class="reel-track" role="group" aria-label="Choose a project"></div><div class="reel-overview-column" hidden></div><aside class="reel-detail" id="project-detail" aria-label="Project images" hidden><div class="reel-detail-gallery"></div></aside></div><p class="sr-only reel-announcement" role="status" aria-live="polite"></p>
+  <noscript><div class="reel-fallback"><a href="https://word-surge.web.app/">Word Surge</a><span>All Talk — coming soon</span><span>Zoo Zoo — coming soon</span><span>Bombsy — coming soon</span><span>Forget It — coming soon</span><span>Bayberry Hill Holdings — coming soon</span><span>Routine EZ — coming soon</span><span>Endless Ink — coming soon</span></div></noscript>
 </section>
 <section class="about" id="about" aria-labelledby="about-title"><div class="wrap about-grid">
-<div class="about-left reveal"><p class="eyebrow">02 / THE PERSON BEHIND THE PIXELS</p><h2 id="about-title">Curious mind.<br>Builder at heart<span class="period">.</span></h2><div class="about-stamp" aria-hidden="true"><span>✳</span><p>DESIGN MEETS<br>DEVELOPMENT</p></div></div>
-<div class="about-copy reveal"><p class="about-lead">I’m Ryan, a developer and designer who likes turning a good idea into something you can actually use.</p><p>I work across the whole picture — from the first design in Figma to the front end, back end, and launch. I’ve shipped iOS games with Unity and C#, and built full-stack web apps with Firebase and Node.js.</p><p>My sweet spot? Products that are fast, intuitive, and a little bit playful. I care about the small details that make an experience feel right.</p><div class="toolbox"><span class="eyebrow">SOME TOOLS OF THE TRADE</span><div class="tool-tags"><span>React</span><span>JavaScript</span><span>HTML & CSS</span><span>Node.js</span><span>Firebase</span><span>Unity</span><span>C#</span><span>Flutter</span><span>Dart</span><span>Figma</span><span>Stripe</span><span>Krita</span><span>Canva</span><span>C</span></div></div></div>
+<div class="about-copy reveal"><h2 id="about-title">A little about me</h2><p class="about-lead">I’m Ryan, a developer and designer who likes turning a good idea into something you can actually use.</p><p>I work across the whole picture from the first design in Figma to the front end, back end, and launch. I’ve shipped iOS games with Unity and C#, and built full-stack web apps with Firebase and Node.js.</p><p>My sweet spot? Products that are fast, intuitive, and a little bit playful. I care about the small details that make an experience feel right.</p></div>
+<div class="about-orbit reveal"><div class="tool-tags" aria-label="Tools of the trade">
+  <span class="tool-icon" role="img" aria-label="React" data-label="React"><img src="images/tool-react.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="JavaScript" data-label="JavaScript"><img src="images/tool-javascript.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="HTML" data-label="HTML"><img src="images/tool-html5.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="CSS" data-label="CSS"><img src="images/tool-css3.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Node.js" data-label="Node.js"><img src="images/tool-nodejs.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Firebase" data-label="Firebase"><img src="images/tool-firebase.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Unity" data-label="Unity"><img src="images/tool-unity.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="C#" data-label="C#"><img src="images/tool-csharp.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Flutter" data-label="Flutter"><img src="images/tool-flutter.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Dart" data-label="Dart"><img src="images/tool-dart.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Figma" data-label="Figma"><img src="images/tool-figma.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Stripe" data-label="Stripe"><img src="images/tool-stripe.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Krita" data-label="Krita"><img src="images/tool-krita.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="Canva" data-label="Canva"><img src="images/tool-canva.svg" alt="" loading="lazy"></span>
+  <span class="tool-icon" role="img" aria-label="C" data-label="C"><img src="images/tool-c.svg" alt="" loading="lazy"></span>
+</div></div>
 </div></section>
-<section class="contact wrap" id="contact" aria-labelledby="contact-title"><div class="contact-copy reveal"><p class="eyebrow">03 / NEXT UP: YOUR IDEA</p><h2 id="contact-title">Let’s make<br>something<br><span class="contact-special">good together.<svg viewBox="0 0 420 25" fill="none" aria-hidden="true"><path d="M3 19Q205 -5 417 12M40 23Q240 5 389 18" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span></h2><p>Have a project in mind, a question, or just want to say hey?<br>I’d love to hear from you.</p></div>
+<section class="contact wrap" id="contact" aria-labelledby="contact-title"><div class="contact-copy reveal"><h2 id="contact-title">Let’s get in touch</h2></div>
 <form action="https://formspree.io/f/mwpordoz" method="POST" class="contact-form reveal"><label for="name">What’s your name?</label><input id="name" name="name" autocomplete="name" placeholder="Your name" required maxlength="100"><label for="email">And your email?</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="254"><label for="message">What are you thinking?</label><textarea id="message" name="message" rows="3" placeholder="A little about your idea…" required maxlength="5000"></textarea><button class="button button-dark" type="submit">Send a message <span class="button-arrow" aria-hidden="true">↗</span></button><p class="form-status" role="status" aria-live="polite"></p></form>
 </section>
+</div>
 </main>
-<footer class="wrap"><a class="logo" href="#home" aria-label="Back to top">ryan<span class="logo-star" aria-hidden="true">✳</span></a><p>© <span id="year">2026</span> Ryan. Made with care & a little caffeine.</p><div class="footer-actions"><button id="motion-toggle" aria-pressed="false">Pause motion</button><a href="#home">Back to top ↑</a></div></footer>
+<footer class="wrap site-footer"><a class="footer-brand" href="#home" aria-label="Ryan Crahan, back to top"><span class="footer-brand-copy"><strong>Ryan Crahan</strong><small>Developer &amp; Designer</small></span></a><p class="footer-note">© <span id="year">2026</span> Ryan Crahan. Made with care.</p><a class="footer-top" href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
